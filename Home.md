@@ -1,4 +1,4 @@
-Welcome to the MathML Canonicalizer wiki!
+Welcome to the **MathML Canonicalizer** wiki!
 
 Goal of this project is to create Java based application for canonization of MathML formulae.
 
