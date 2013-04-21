@@ -15,12 +15,12 @@ This canonicalized form of MathML can then be used for easy decision
 if two differently written MathML formulae represent the same expression,
 or by MathML search and comparison engines.
 
-Authors
--------
- * David Formánek ( učo 396518 )
- * Jakub Adler ( učo 396111 )
- * Jaroslav Dufek ( učo 374610 )
- * Robert Šiška ( učo 374540 )
+Contributors
+------------
+ * David Formánek [github.com/formanek](http://github.com/formanek) (učo 396518)
+ * Jakub Adler (učo 396111)
+ * Jaroslav Dufek [github.com/N3xtGeN](http://github.com/N3xtGeN) (učo 374610)
+ * Robert Šiška [github.com/RobSis](http://github.com/RobSis) (učo 374540)
 
  [Tasks assignment](https://github.com/formanek/MathMLCan/wiki/Tasks-assignment)
 
