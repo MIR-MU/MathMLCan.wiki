@@ -1,4 +1,5 @@
 # Welcome to the MathML Canonicalizer wiki!
+
 Goal of this project is to create Java based application for canonization of MathML formulae.
 
 This canonized form of MathML can then be used for easy decision if two differently written MathML formulae represent the same expression, or by MathML search and comparison engines.
