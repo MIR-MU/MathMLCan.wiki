@@ -1,4 +1,4 @@
-# Welcome to the MathML Canonicalizer wiki!
+Welcome to the MathML Canonicalizer wiki!
 
 Goal of this project is to create Java based application for canonization of MathML formulae.
 
@@ -10,4 +10,4 @@ This canonized form of MathML can then be used for easy decision if two differen
 * Jakub Adler ( učo 396111 )
 * Jaroslav Dufek ( učo 374610 )
 
-
+[Tasks assignment](https://github.com/formanek/MathMLCan/wiki/Tasks-assignment)
