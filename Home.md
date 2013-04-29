@@ -18,7 +18,7 @@ or by MathML search and comparison engines.
 Contributors
 ------------
  * David Formánek [github.com/formanek](http://github.com/formanek) (učo 396518)
- * Jakub Adler (učo 396111)
+ * Jakub Adler [github.com/jakubadler](http://github.com/jakubadler) (učo 396111)
  * Jaroslav Dufek [github.com/N3xtGeN](http://github.com/N3xtGeN) (učo 374610)
  * Robert Šiška [github.com/RobSis](http://github.com/RobSis) (učo 374540)
 
