@@ -1,8 +1,7 @@
 MathMLCan
 =========
 
-**MathMLCan** is a tool which performs canonicalization of mathematical expressions
-written in MathML (Mathematical Markup Language).
+**MathML Canonicalizer** is a tool which performs canonicalization of MathML expressions. Original version can be found [here](https://mir.fi.muni.cz/mathml-normalization/index.html#mathml-canonicalizer).
 
 Introduction
 ------------
@@ -17,12 +16,20 @@ or by MathML search and comparison engines.
 
 Contributors
 ------------
- * David Formánek [github.com/formanek](http://github.com/formanek) (učo 396518)
- * Jakub Adler [github.com/jakubadler](http://github.com/jakubadler) (učo 396111)
- * Jaroslav Dufek [github.com/N3xtGeN](http://github.com/N3xtGeN) (učo 374610)
- * Robert Šiška [github.com/RobSis](http://github.com/RobSis) (učo 374540)
-
- [Tasks assignment](https://github.com/formanek/MathMLCan/wiki/Tasks-assignment)
+ * [David Formánek](http://github.com/formanek)
+   * project leading
+   * architecture
+   * class for module testing and some tests
+   * MfencedReplacer tests and implementation
+ * [Jakub Adler](http://github.com/jakubadler)
+   * MrowNormalizer tests and implemntation
+ * [Jaroslav Dufek](http://github.com/N3xtGeN)
+   * OperatorNormalizer tests and implementation
+   * ScriptNormalizer tests and implementation
+ * [Robert Šiška](http://github.com/RobSis)
+   * XML properties loading
+   * CLI and GUI
+   * ElementMinimizer improvements
 
 Licence
 -------
