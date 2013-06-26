@@ -4,6 +4,16 @@ Each module (a class implementing *Module* interface) is responsible for differe
 
 ElementMinimizer
 ----------------
+Stream module which removes elements and attributes that are insignificant
+for the formula searching and indexing purposes, e.g. appearance-altering tags and attributes.
+You can specify elements to remove whose children should be kept, and elements to be removed including their children.
+
+With attributes, the other approach is used - all attributes are removed, except those we want to keep.
+Any element can be configured to have its own attribute whitelist. Attributes with exact values can be marked to be kept too.
+
+This module also removes XML comments.
+
+This module is based on information from chapters 3 and 4.3.2 of MathML Version 2.0 (Second Edition) W3C Recommendation.
 
 MfencedReplacer
 ---------------
