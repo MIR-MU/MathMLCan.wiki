@@ -21,9 +21,10 @@ DOM module replacing all ocurrences of `mfenced` elements. Fenced formulae are c
 
 MrowNormalizer
 --------------
-
 OperatorNormalizer
 ------------------
+DOM module which removes all empty operator elements and/or operator elements with given operators (specified in config file). It also normalizes function application in three formats: `<mi>` element with function name which is followed by `<mo>` element containing operators specified in config file and then followed by either one element or `<mrow>` element or `<mo>` element with `(` opening bracket in which case the function is applied to all elements until matching `)`. The function application is converted to format: `<mi>f</mi><mrow><mo>(</mo> arguments <mo>)</mo></mrow>`
 
 ScriptNormalizer
 ----------------
+DOM module which removes all empty script elements specified in config file; removes script elements specified in config with just one child element and puts this child element on its place. It also converts `<msubsup>` elements and/or `<msub>` elements with `<msup>` inside to `<msup>` elements with `<msub>` inside.
