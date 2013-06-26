@@ -23,7 +23,7 @@ MrowNormalizer
 --------------
 OperatorNormalizer
 ------------------
-DOM module which removes all empty operator elements and/or operator elements with given operators (specified in config file). It also normalizes function application in three formats: `<mi>` element with function name which is followed by `<mo>` element containing operators specified in config file and then followed by either one element or `<mrow>` element or `<mo>` element with `(` opening bracket in which case the function is applied to all elements until matching `)`. The function application is converted to format: `<mi>f</mi><mrow><mo>(</mo> arguments <mo>)</mo></mrow>`
+DOM module which removes all empty operator elements and/or operator elements with given operators (specified in config file). It also normalizes function application in three formats: `<mi>` element with function name which is followed by `<mo>` element containing operators specified in config file and then followed by either one function argument directly or `<mrow>` element with arguments inside or by `<mo>` element with `(` opening bracket function arguments and matching `)`. The function application is converted to format: `<mi>f</mi><mrow><mo>(</mo> arguments <mo>)</mo></mrow>`
 
 ScriptNormalizer
 ----------------
