@@ -21,9 +21,19 @@ DOM module replacing all ocurrences of `mfenced` elements. Fenced formulae are c
 
 MrowNormalizer
 --------------
+DOM module which removes unnecessary `mrow` elements and also adds
+`mrow` elements around detected parentheses to be same as would be output of
+MfencedReplacer.
+Operators to be detected as parentheses can be configured.
+Module can be configured whether to wrap the detected parentheses
+and/or its content in `mrow`.
+`mrow` elements are removed according to their parent's required child count
+specified in chapter 3.1.3 of MathML Version 3.0 W3C Recommendation but can
+also be configured.
+
 OperatorNormalizer
 ------------------
-DOM module which removes all empty operator elements and/or operator elements with given operators (specified in config file). It also normalizes function application in three formats: `<mi>` element with function name which is followed by `<mo>` element containing operators specified in config file and then followed by either one function argument directly or `<mrow>` element with arguments inside or by `<mo>` element with `(` opening bracket function arguments and matching `)`. The function application is converted to format: `<mi>f</mi><mrow><mo>(</mo> arguments <mo>)</mo></mrow>`
+DOM module which removes all empty operator elements and/or operator elements with given operators (specified in config file). It also normalizes function application in three formats: `<mi>` element with function name which is followed by `<mo>` element containing operators specified in config file and then followed by either one element or `<mrow>` element or `<mo>` element with `(` opening bracket in which case the function is applied to all elements until matching `)`. The function application is converted to format: `<mi>f</mi><mrow><mo>(</mo> arguments <mo>)</mo></mrow>`
 
 ScriptNormalizer
 ----------------
