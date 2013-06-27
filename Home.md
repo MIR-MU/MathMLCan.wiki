@@ -18,6 +18,16 @@ Architecture
 ------------
 The functionality of canonicalizer is divided into [**modules**](/formanek/MathMLCan/wiki/Modules). *MathMLCanonicalizer* class can be initialized using XML configuration or manually by adding initialized modules or used with default settings stored in property files. Then it takes input stream with MathML document and produces canonicalized output stream. Class *Settings* provides static helper methods and loads global settings. *MathMLCanonicalization* is the runnable class connecting canonicalizer with command line and graphical interface.
 
+Invocation
+----------
+```none
+Usage: mathmlcan [-c /path/to/config.xml] [-w] [/path/to/input.mathml | /path/to/directory/]...
+'-c' <arg>   load configuration file.
+'-w'         overwrite given files
+'-h'         this text
+```
+When no input files are given, the GUI will be started.
+
 Contributors
 ------------
  * [David Formánek](http://github.com/formanek)
