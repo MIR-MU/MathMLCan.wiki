@@ -38,3 +38,7 @@ DOM module which removes all empty operator elements and/or operator elements wi
 ScriptNormalizer
 ----------------
 DOM module which removes all empty script elements specified in config file; removes script elements specified in config with just one child element and puts this child element on its place. It also converts `<msubsup>` elements and/or `<msub>` elements with `<msup>` inside to `<msup>` elements with `<msub>` inside.
+
+UnaryOperatorRemover
+--------------------
+DOM module removing selected unary operators (e.g. +, -, −, ∓, ∔, ∸, ⊕, ⊖, ⊝, ⊞). This modifies meaning of the input MathML but improves similarity of various formulae that is useful feature for similarity search.

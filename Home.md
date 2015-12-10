@@ -16,27 +16,40 @@ or by MathML search and comparison engines.
 
 Architecture
 ------------
-The functionality of canonicalizer is divided into [**modules**](/formanek/MathMLCan/wiki/Modules). *MathMLCanonicalizer* class can be initialized using XML configuration or manually by adding initialized modules or used with default settings stored in property files. Then it takes input stream with MathML document and produces canonicalized output stream. Class *Settings* provides static helper methods and loads global settings. *MathMLCanonicalization* is the runnable class connecting canonicalizer with command line and graphical interface.
+The functionality of canonicalizer is divided into [**modules**](/michal-ruzicka/MathMLCan/wiki/Modules). *MathMLCanonicalizer* class can be initialized using XML configuration or manually by adding initialized modules or used with default settings stored in property files. Then it takes input stream with MathML document and produces canonicalized output stream. Class *Settings* provides static helper methods and loads global settings. *MathMLCanonicalization* is the runnable class connecting canonicalizer with command line and graphical interface.
 
 Invocation
 ----------
 ```none
-Usage: mathmlcan [-c /path/to/config.xml] [-w] [/path/to/input.mathml | /path/to/directory/]...
-'-c' <arg>   load configuration file.
-'-w'         overwrite given files
-'-h'         this text
+Usage:
+	java -jar mathml-canonicalizer.jar [ -c /path/to/config.xml ] [ -w ] [ -d ] { /path/to/input.xhtml | /path/to/directory [ | ... ] }
+	java -jar mathml-canonicalizer.jar -p
+	java -jar mathml-canonicalizer.jar -h
+Options:
+        -c,--config-file <arg>                  load configuration file
+        -d,--inject-xhtml-mathml-svg-dtd        enforce injection of XHTML 1.1
+                                                plus MathML 2.0 plus SVG 1.1 DTD
+                                                reference into input documents
+        -h,--help                               print help
+        -p,--print-default-config-file          print default configuration that
+                                                will be used if no config file
+                                                is supplied
+        -w,--overwrite-inputs                   overwrite input files by
+                                                canonical outputs
 ```
 When no input files are given, the GUI will be started.
 
 Contributors
 ------------
- * [David Formánek](http://github.com/formanek)
+ * [Michal Růžička](http://github.com/michal-ruzicka)
    * project leading
+   * [MIR tools](https://mir.fi.muni.cz/#projects) integration
+ * [David Formánek](http://github.com/formanek)
    * architecture
    * class for module testing and some tests
    * MfencedReplacer tests and implementation
  * [Jakub Adler](http://github.com/jakubadler)
-   * MrowNormalizer tests and implemntation
+   * MrowNormalizer tests and implementation
  * [Jaroslav Dufek](http://github.com/N3xtGeN)
    * OperatorNormalizer tests and implementation
    * ScriptNormalizer tests and implementation
