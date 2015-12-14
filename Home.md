@@ -39,6 +39,20 @@ Options:
 ```
 When no input files are given, the GUI will be started.
 
+### File encoding on Windows
+
+On Windows, file encoding defaults to system-language-specific single-byte
+encoding. To ensure JVM uses UTF-8 start JVM with command line argument
+`-Dfile.encoding=UTF-8`:
+
+```none
+java -Dfile.encoding=UTF-8 -jar mathml-canonicalizer.jar
+```
+
+However, be aware the default Windows command line shell has significant
+problems with Unicode in the default configuration. Try Lucida console font with
+appropriate [shell code page setting via `chcp 65001` command](http://stackoverflow.com/questions/388490/unicode-characters-in-windows-command-line-how/388500#388500).
+
 Contributors
 ------------
  * [Michal Růžička](http://github.com/michal-ruzicka)
