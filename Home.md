@@ -16,7 +16,7 @@ or by MathML search and comparison engines.
 
 Architecture
 ------------
-The functionality of canonicalizer is divided into [**modules**](/michal-ruzicka/MathMLCan/wiki/Modules). *MathMLCanonicalizer* class can be initialized using XML configuration or manually by adding initialized modules or used with default settings stored in property files. Then it takes input stream with MathML document and produces canonicalized output stream. Class *Settings* provides static helper methods and loads global settings. *MathMLCanonicalization* is the runnable class connecting canonicalizer with command line and graphical interface.
+The functionality of canonicalizer is divided into [**modules**](/michal-ruzicka/MathMLCan/wiki/Modules). *MathMLCanonicalizer* class can be initialized using XML configuration or manually by adding initialized modules or used with default settings stored in property files. Then it takes input stream with MathML document and produces canonicalized output stream. Class *Settings* provides static helper methods and loads global settings. *MathMLCanonicalizerCommandLineTool* is the runnable class connecting canonicalizer with command line and graphical interface.
 
 Invocation
 ----------
