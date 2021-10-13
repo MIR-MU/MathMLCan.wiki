@@ -37,7 +37,6 @@ Options:
         -w,--overwrite-inputs                   overwrite input files by
                                                 canonical outputs
 ```
-When no input files are given, the GUI will be started.
 
 ### File encoding on Windows
 
