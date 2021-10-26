@@ -20,22 +20,26 @@ The functionality of canonicalizer is divided into [**modules**](/michal-ruzicka
 
 Invocation
 ----------
-```none
+
+```
 Usage:
-	java -jar mathml-canonicalizer.jar [ -c /path/to/config.xml ] [ -w ] [ -d ] { /path/to/input.xhtml | /path/to/directory [ | ... ] }
-	java -jar mathml-canonicalizer.jar -p
-	java -jar mathml-canonicalizer.jar -h
+	java -jar mathml-canonicalizer.jar [ -c </path/to/config.xml> ] [ -w ] [ -d ] </path/to/input>...
+	java -jar mathml-canonicalizer.jar -p | --print-default-config-file
+	java -jar mathml-canonicalizer.jar -h | --help
+
+NB: </path/to/input> is /path/to/file.xhtml or /path/to/directory
+
 Options:
-        -c,--config-file <arg>                  load configuration file
-        -d,--inject-xhtml-mathml-svg-dtd        enforce injection of XHTML 1.1
+        -c,--config-file <arg>                  Load configuration file.
+        -d,--inject-xhtml-mathml-svg-dtd        Enforce injection of XHTML 1.1
                                                 plus MathML 2.0 plus SVG 1.1 DTD
-                                                reference into input documents
-        -h,--help                               print help
-        -p,--print-default-config-file          print default configuration that
+                                                reference into input documents.
+        -h,--help                               Print help (this screen).
+        -p,--print-default-config-file          Print default configuration that
                                                 will be used if no config file
-                                                is supplied
-        -w,--overwrite-inputs                   overwrite input files by
-                                                canonical outputs
+                                                is supplied.
+        -w,--overwrite-inputs                   Overwrite input files by
+                                                produced canonical outputs.
 ```
 
 ### File encoding on Windows
