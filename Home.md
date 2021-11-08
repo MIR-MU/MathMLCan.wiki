@@ -22,6 +22,11 @@ Invocation
 ----------
 
 ```
+.jar file creation:
+	enter the project folder in command line
+	type: mvn clean install (need to have maven installed)
+	runnable .jar file should be in folder "target"
+
 Usage:
 	java -jar mathml-canonicalizer.jar [ -c </path/to/config.xml> ] [ -w ] [ -d ] </path/to/input>...
 	java -jar mathml-canonicalizer.jar -p | --print-default-config-file
