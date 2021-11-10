@@ -18,15 +18,19 @@ Architecture
 ------------
 The functionality of canonicalizer is divided into [**modules**](/michal-ruzicka/MathMLCan/wiki/Modules). *MathMLCanonicalizer* class can be initialized using XML configuration or manually by adding initialized modules or used with default settings stored in property files. Then it takes input stream with MathML document and produces canonicalized output stream. Class *Settings* provides static helper methods and loads global settings. *MathMLCanonicalizerCommandLineTool* is the runnable class connecting canonicalizer with command line interface.
 
+How to build the project
+------------------------
+The project is build as Maven project from the root directory:
+```
+mvn clean install
+```
+
+Executable `.jar` file is located in `target` directory.
+
 Invocation
 ----------
 
 ```
-.jar file creation:
-	enter the project folder in command line
-	type: mvn clean install (need to have maven installed)
-	runnable .jar file should be in folder "target"
-
 Usage:
 	java -jar mathml-canonicalizer.jar [ -c </path/to/config.xml> ] [ -w ] [ -d ] </path/to/input>...
 	java -jar mathml-canonicalizer.jar -p | --print-default-config-file
